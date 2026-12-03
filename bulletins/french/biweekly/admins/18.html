@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Copilot Bulletin Biweekly #18 — Du 15 novembre au 30 novembre 2026 · Admins Edition</title>
+  <style>
+@media (prefers-color-scheme: dark) {
+  body, body > table {
+    background-color: #0d1117 !important;
+  }
+  body > table > tbody > tr > td > table {
+    background-color: #161b22 !important;
+  }
+  td[bgcolor="#24292f"] {
+    background-color: #010409 !important;
+  }
+  p, li, td.content, td.content td {
+    color: #e6edf3 !important;
+  }
+  h3, h4, strong {
+    color: #e6edf3 !important;
+  }
+  h3 {
+    border-bottom-color: #30363d !important;
+  }
+  td[style*="border-bottom"] {
+    border-bottom-color: #30363d !important;
+  }
+  a {
+    color: #58a6ff !important;
+  }
+  hr {
+    border-top-color: #30363d !important;
+  }
+  th {
+    border-color: #30363d !important;
+    background-color: #161b22 !important;
+    color: #e6edf3 !important;
+  }
+  code {
+    background-color: #262c36 !important;
+    color: #e6edf3 !important;
+  }
+}
+</style>
+</head>
+<body style="margin:0; padding:0; background-color:#f6f8fa; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f6f8fa;">
+    <tr>
+      <td align="center" style="padding:0 16px;">
+      </td>
+    </tr>
+    <tr>
+      <td align="center" style="padding:16px 16px 28px 16px;">
+        <table role="presentation" width="720" cellpadding="0" cellspacing="0" style="background-color:#ffffff; border:1px solid #a78bfa; border-radius:8px; max-width:720px;">
+          <!-- Header -->
+          <tr>
+              <td bgcolor="#24292f" style="background-color:#24292f; mso-shading:#24292f; padding:0; border-radius:8px 8px 0 0; font-size:18px; font-weight:600; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
+                <img alt="GitHub Copilot Bulletin" width="720" height="84" style="display:block; width:100%; height:auto; min-height:72px; border:0; border-radius:8px 8px 0 0;" src="https://copilot-bulletins.github.io/bulletins/headers/banner.png">
+              </td>
+          </tr>
+          <!-- Subtitle -->
+          <tr>
+            <td style="padding:24px 32px 8px 32px; border-bottom:1px solid #d0d7de;">
+              <p style="margin:0; font-size:15px; font-weight:600; color:#24292f;">Biweekly #18 · Du 15 novembre au 30 novembre 2026 · Admins Edition</p>
+            </td>
+          </tr>
+          <!-- Body -->
+          <tr>
+            <td class="content" style="padding:24px 32px 32px 32px; color:#1f2328; font-size:14px; line-height:1.6;">
+              <h3 id="dart-le-fil-de-cette-édition" style="margin: 24px 0 8px 0; font-size: 16px; font-weight: 600; color: #24292f; border-bottom: 1px solid #d0d7de; padding-bottom: 8px;">🎯 Le fil de cette édition</h3>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">Cette quinzaine renforce le contrôle des administrateurs sur des agents de plus en plus autonomes : traçabilité des sessions dans les outils de sécurité d'entreprise, gouvernance centralisée des personnalisations et mesure concrète de l'efficacité des revues. L'enjeu est clair : étendre l'usage de Copilot sans perdre en visibilité, en conformité ni en maîtrise des coûts.</p>
+              <h3 id="warning-attention" style="margin: 24px 0 8px 0; font-size: 16px; font-weight: 600; color: #24292f; border-bottom: 1px solid #d0d7de; padding-bottom: 8px;">⚠️ Attention</h3>
+              <ul style="margin: 8px 0; padding-left: 24px;">
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization" style="color: #0969da; text-decoration: underline;">Copilot code review billing will default to the organization</a> — <strong style="font-weight: 600; color: #24292f;">Deadline: 30 décembre 2026</strong> — Si aucun choix n'est enregistré, les revues seront facturées à l'organisation. Pour conserver la facturation actuelle, sélectionnez <strong style="font-weight: 600; color: #24292f;">Member</strong> dans vos <a href="https://docs.github.com/en/enterprise-cloud@latest/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review" style="color: #0969da; text-decoration: underline;">paramètres de code review</a>.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december" style="color: #0969da; text-decoration: underline;">Upcoming deprecation of MAI-Code-1.1-Flash in December</a> — <strong style="font-weight: 600; color: #24292f;">Deadline: 18 décembre 2026</strong> — Activez le modèle de remplacement dans vos politiques de modèles, en vous appuyant sur la liste des <a href="https://docs.github.com/en/enterprise-cloud@latest/copilot/reference/ai-models/supported-models" style="color: #0969da; text-decoration: underline;">modèles pris en charge</a>.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/changelog/2026-11-16-vs-code-retires-the-local-harness-in-february-2027" style="color: #0969da; text-decoration: underline;">VS Code retires the Local harness in February 2027</a> — <strong style="font-weight: 600; color: #24292f;">Deadline: février 2027</strong> — Préparez la migration de vos équipes vers le harness Copilot, désormais le harness par défaut dans VS Code.</li>
+              </ul>
+              <h3 id="rocket-passez-à-laction" style="margin: 24px 0 8px 0; font-size: 16px; font-weight: 600; color: #24292f; border-bottom: 1px solid #d0d7de; padding-bottom: 8px;">🚀 Passez à l'action</h3>
+              <ul style="margin: 8px 0; padding-left: 24px;">
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;">Diffusez l'activité des agents Copilot vers vos outils de sécurité via le <a href="https://docs.github.com/en/enterprise-cloud@latest/admin/monitoring-activity-in-your-enterprise/reviewing-audit-logs-for-your-enterprise/streaming-the-audit-log-for-your-enterprise" style="color: #0969da; text-decoration: underline;">streaming du journal d'audit</a>.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;">Imposez des personnalisations approuvées grâce aux <a href="https://docs.github.com/en/enterprise-cloud@latest/copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/manage-plugin-marketplaces-and-plugins" style="color: #0969da; text-decoration: underline;">paramètres gérés des plugins et marketplaces</a>.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;">Activez la détection de secrets et le mode Adaptive dans la <a href="https://docs.github.com/en/enterprise-cloud@latest/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review" style="color: #0969da; text-decoration: underline;">configuration de Copilot code review</a>.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;">Suivez l'impact des revues par dépôt avec les <a href="https://docs.github.com/en/enterprise-cloud@latest/copilot/how-tos/administer-copilot/view-repository-insights" style="color: #0969da; text-decoration: underline;">Repository insights</a>.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;">Des questions ou besoin d'accompagnement ? Contactez votre équipe GitHub, nous sommes là pour vous aider.</li>
+              </ul>
+              <h3 id="trophy-top-5-des-mises-à-jour" style="margin: 24px 0 8px 0; font-size: 16px; font-weight: 600; color: #24292f; border-bottom: 1px solid #d0d7de; padding-bottom: 8px;">🏆 Top 5 des mises à jour</h3>
+              <h4 id="1-lactivité-copilot-visible-dans-microsoft-agent-365" style="margin: 20px 0 6px 0; font-size: 14px; font-weight: 600; color: #24292f;">1. L'activité Copilot visible dans Microsoft Agent 365</h4>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">Les entreprises utilisant les Enterprise Managed Users peuvent transmettre l'activité des agents Copilot (cloud, CLI, VS Code, JetBrains...) vers Microsoft Agent 365 : sessions, prompts, appels d'outils, avec des signaux de risque dans Purview et Defender.</p>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">→ <a href="https://github.blog/changelog/2026-11-17-monitor-github-copilot-activity-through-microsoft-agent-365" style="color: #0969da; text-decoration: underline;">Changelog: Monitor GitHub Copilot activity through Microsoft Agent 365</a></p>
+              <h4 id="2-des-personnalisations-uniquement-via-plugins-approuvés" style="margin: 20px 0 6px 0; font-size: 14px; font-weight: 600; color: #24292f;">2. Des personnalisations uniquement via plugins approuvés</h4>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">Le paramètre géré <code>strictPluginOnlyCustomization</code> bloque les skills, agents, hooks, serveurs MCP ou extensions configurés localement. Combiné à <code>strictKnownMarketplaces</code>, il permet de distribuer des outils validés sans désactiver ces capacités.</p>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">→ <a href="https://github.blog/changelog/2026-11-16-control-where-github-copilot-customizations-come-from" style="color: #0969da; text-decoration: underline;">Changelog: Control where GitHub Copilot customizations come from</a></p>
+              <h4 id="3-des-plugins-par-défaut-pour-chaque-équipe" style="margin: 20px 0 6px 0; font-size: 14px; font-weight: 600; color: #24292f;">3. Des plugins par défaut pour chaque équipe</h4>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">Les personnalisations d'équipe sont disponibles en GA pour Copilot Business et Enterprise. Mainteneurs et propriétaires d'organisation définissent des plugins approuvés par équipe, tandis que les politiques d'entreprise et d'organisation restent prioritaires.</p>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">→ <a href="https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team" style="color: #0969da; text-decoration: underline;">Changelog: Customize GitHub Copilot for your team</a></p>
+              <h4 id="4-détection-de-secrets-dans-les-revues-et-les-sessions-dagents" style="margin: 20px 0 6px 0; font-size: 14px; font-weight: 600; color: #24292f;">4. Détection de secrets dans les revues et les sessions d'agents</h4>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">Copilot code review signale désormais les secrets exposés (500+ formats connus et détection par IA) et choisit son niveau d'effort selon le risque. Le spécialiste de revue de sécurité exécute aussi le secret scanning dans la CLI et l'app (preview, opt-in).</p>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">Sources:<br>→ <a href="https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more" style="color: #0969da; text-decoration: underline;">Changelog: Copilot code review: Adaptive effort, secret detection, and more</a><br>→ <a href="https://github.blog/changelog/2026-11-17-secret-scanning-on-demand-for-developers-and-agents" style="color: #0969da; text-decoration: underline;">Changelog: Secret scanning on demand for developers and agents</a></p>
+              <h4 id="5-mesurer-limpact-de-copilot-code-review-par-dépôt" style="margin: 20px 0 6px 0; font-size: 14px; font-weight: 600; color: #24292f;">5. Mesurer l'impact de Copilot code review par dépôt</h4>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">La nouvelle page Repository insights affiche les commentaires traités, les commentaires critiques corrigés et les PR fusionnées sans revue Copilot. Les mêmes métriques sont exposées dans l'API de métriques d'usage pour vos tableaux de bord.</p>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">→ <a href="https://github.blog/changelog/2026-11-17-track-copilot-code-review-outcomes-in-repository-insights" style="color: #0969da; text-decoration: underline;">Changelog: Track Copilot code review outcomes in Repository insights</a></p>
+              <h3 id="bar_chart-la-quinzaine-en-chiffres" style="margin: 24px 0 8px 0; font-size: 16px; font-weight: 600; color: #24292f; border-bottom: 1px solid #d0d7de; padding-bottom: 8px;">📊 La quinzaine en chiffres</h3>
+              <ul style="margin: 8px 0; padding-left: 24px;">
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/" style="color: #0969da; text-decoration: underline;"><strong style="font-weight: 600; color: #24292f;">1,4 million</strong> de pull requests</a> analysées pour concevoir les niveaux d'effort de Copilot code review</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/" style="color: #0969da; text-decoration: underline;"><strong style="font-weight: 600; color: #24292f;">+4,9 points</strong> de bugs critiques détectés</a> en combinant deux modèles de revue (de 61,3 % à 66,2 % sur ReviewBench)</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/changelog/2026-11-17-secret-scanning-on-demand-for-developers-and-agents" style="color: #0969da; text-decoration: underline;"><strong style="font-weight: 600; color: #24292f;">500+</strong> types de secrets</a> détectés, grâce à plus de 150 partenaires</li>
+              </ul>
+              <h3 id="pushpin-également-dans-cette-édition" style="margin: 24px 0 8px 0; font-size: 16px; font-weight: 600; color: #24292f; border-bottom: 1px solid #d0d7de; padding-bottom: 8px;">📌 Également dans cette édition</h3>
+              <ul style="margin: 8px 0; padding-left: 24px;">
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/changelog/2026-11-17-github-copilot-cli-adds-microsoft-entra-sign-in-as-a-preview" style="color: #0969da; text-decoration: underline;">GitHub Copilot CLI adds Microsoft Entra sign-in as a preview</a> — SSO silencieux pour les EMU via OIDC et prise en charge des licences Microsoft 365 Copilot.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot" style="color: #0969da; text-decoration: underline;">Connect Supabase, Box, Calendly, and more to Copilot</a> — Huit nouveaux connecteurs MCP vérifiés, contrôlables via votre <a href="https://docs.github.com/en/enterprise-cloud@latest/copilot/how-tos/administer-copilot/manage-mcp-usage/configure-enterprise-allowlist" style="color: #0969da; text-decoration: underline;">allowlist MCP d'entreprise</a>.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/changelog/2026-11-17-github-copilot-app-microsoft-ignite-releases" style="color: #0969da; text-decoration: underline;">GitHub Copilot app, Microsoft Ignite releases</a> — L'app prend en charge les dépôts Azure DevOps (preview) et GitHub Enterprise Server.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview" style="color: #0969da; text-decoration: underline;">GitHub Copilot Evals is now in public preview</a> — Testez de façon répétable vos skills, agents et outils MCP avant de les déployer.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026" style="color: #0969da; text-decoration: underline;">GitHub Copilot models deprecated on November 16, 2026</a> — Claude Opus 4.8, Claude Opus 5 et GPT-5.6 Terra retirés, comme <a href="https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026" style="color: #0969da; text-decoration: underline;">Claude Opus 4.8 (fast)</a> le 30 novembre.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;">Envie d'en voir plus ? Parcourez le <a href="https://github.blog/changelog/?label=copilot&amp;opened-months=3" style="color: #0969da; text-decoration: underline;">changelog complet de GitHub Copilot</a>.</li>
+              </ul>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
