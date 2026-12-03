@@ -7,6 +7,13 @@
     <language>french</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/french/monthly/admins/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly #9 — Novembre 2026 · Admins Edition</title>
+      <link>https://copilot-bulletins.github.io/#fr/monthly/admins/9</link>
+      <description>En novembre, GitHub a donné aux administrateurs plus de visibilité et plus de contrôle sur Copilot. Les métriques mesurent désormais l'effet réel des revues de code, les journaux d'audit couvrent l'activité des agents, et les personnalisations peuvent être canalisées via des sources approuvées. Résultat : une gouvernance plus fine, sans désactiver les capacités utiles aux équipes.</description>
+      <pubDate>Tue, 01 Dec 2026 07:21:37 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#fr/monthly/admins/9</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly #8 — Octobre 2026 · Admins Edition</title>
       <link>https://copilot-bulletins.github.io/#fr/monthly/admins/8</link>
       <description>Octobre marque un déplacement du pilotage de Copilot : la gestion des sièges laisse place à la gestion des budgets d'usage, et la gouvernance s'étend des modèles aux agents exécutés localement. Pour les administrateurs, l'enjeu est de définir dès maintenant les politiques, les plafonds de dépenses et les indicateurs qui encadreront une adoption agentique à grande échelle.</description>

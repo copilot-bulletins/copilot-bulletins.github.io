@@ -7,6 +7,13 @@
     <language>french</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/french/monthly-long/devs/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly (Long) #8 — Novembre 2026 · Devs Edition</title>
+      <link>https://copilot-bulletins.github.io/#fr/monthly-long/devs/8</link>
+      <description>Novembre, marqué par Microsoft Ignite, consolide l'agent Copilot comme environnement de travail complet : il pilote désormais le navigateur, se connecte à davantage de services externes et s'intègre à de nouveaux IDE. La revue de code gagne en finesse en adaptant son effort au risque de chaque pull request et en détectant les secrets avant la fusion. Pour les développeurs, l'enjeu se déplace vers la maîtrise de son outillage : choisir le bon modèle, mesurer l'efficacité de ses skills et agents, et anticiper les retraits de modèles et du harness Local.</description>
+      <pubDate>Tue, 01 Dec 2026 07:20:35 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#fr/monthly-long/devs/8</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly (Long) #7 — Octobre 2026 · Devs Edition</title>
       <link>https://copilot-bulletins.github.io/#fr/monthly-long/devs/7</link>
       <description>Octobre, marqué par GitHub Universe, fait passer Copilot d'un assistant que l'on sollicite à un ensemble d'agents qui travaillent en continu : dans le cloud, sur votre machine, ou déclenchés par des événements de vos dépôts. Le choix du modèle se délègue désormais au routage intelligent, et le contexte (mémoire, outils connectés) se configure une seule fois. Pour les développeurs, l'enjeu se déplace : moins de configuration et de micro-pilotage, plus de définition d'objectifs, de garde-fous et de revue des résultats produits par les agents.</description>

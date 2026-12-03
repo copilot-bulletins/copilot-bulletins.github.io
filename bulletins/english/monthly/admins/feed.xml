@@ -7,6 +7,13 @@
     <language>english</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/english/monthly/admins/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly #9 — November 2026 · Admins Edition</title>
+      <link>https://copilot-bulletins.github.io/#en/monthly/admins/9</link>
+      <description>November gave administrators more central control over agentic AI. Enterprises can now decide where Copilot customizations come from and stream agent activity to the tools they already use for oversight. They can also measure whether AI review feedback is acted on. As agents take on more work, these controls make that work easier to see, check and manage.</description>
+      <pubDate>Tue, 01 Dec 2026 07:21:26 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#en/monthly/admins/9</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly #8 — October 2026 · Admins Edition</title>
       <link>https://copilot-bulletins.github.io/#en/monthly/admins/8</link>
       <description>October shifted Copilot administration from seats to usage. Licensing now centers on enterprise budgets, while new policy APIs, enforced defaults, and managed settings give admins tighter, auditable control over models, plugins, and agents. Richer usage metrics close visibility gaps, so governance decisions can rest on real adoption data rather than estimates.</description>

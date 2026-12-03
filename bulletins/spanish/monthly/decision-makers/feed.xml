@@ -7,6 +7,13 @@
     <language>spanish</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/spanish/monthly/decision-makers/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly #9 — Noviembre 2026 · Decision-Makers Edition</title>
+      <link>https://copilot-bulletins.github.io/#es/monthly/decision-makers/9</link>
+      <description>Noviembre marca el paso de la experimentación a la gestión de la IA a escala. GitHub publica resultados comparables en benchmarks independientes, refuerza la revisión de código automatizada y conecta la actividad de Copilot con los controles corporativos de Microsoft. Para la dirección, esto significa decisiones de inversión basadas en datos medibles, costes más previsibles y una gobernanza integrada.</description>
+      <pubDate>Tue, 01 Dec 2026 07:24:55 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#es/monthly/decision-makers/9</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly #8 — Octubre 2026 · Decision-Makers Edition</title>
       <link>https://copilot-bulletins.github.io/#es/monthly/decision-makers/8</link>
       <description>Octubre, marcado por GitHub Universe, consolida a GitHub como un sistema completo de entrega de software con agentes. El foco pasa de generar código a completar trabajo: orquestación automática de modelos, revisión más rigurosa, automatización gobernada y un modelo comercial basado en consumo. Para los líderes, esto significa más control sobre costes, calidad y adopción medible.</description>

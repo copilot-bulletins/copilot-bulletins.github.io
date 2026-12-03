@@ -7,6 +7,13 @@
     <language>english</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/english/monthly-long/devs/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly (Long) #8 — November 2026 · Devs Edition</title>
+      <link>https://copilot-bulletins.github.io/#en/monthly-long/devs/8</link>
+      <description>November centered on agents that act beyond the editor. Copilot can now drive a real browser, open pull requests against Azure DevOps and GitHub Enterprise Server repositories, and pull context from more third-party services through verified connectors. Review and model choice also matured. Code review now adjusts its effort to each change and checks for exposed secrets, while a wave of new models and a broader Fusion rollout put cost and quality trade-offs directly in developers' hands. For devs, the practical shift is less setup and more delegation, with verification built in.</description>
+      <pubDate>Tue, 01 Dec 2026 07:21:31 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#en/monthly-long/devs/8</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly (Long) #7 — October 2026 · Devs Edition</title>
       <link>https://copilot-bulletins.github.io/#en/monthly-long/devs/7</link>
       <description>October was shaped by GitHub Universe, and the message for developers is that Copilot is becoming a connected agent platform rather than a set of separate tools. Sessions now follow you across the editor, CLI, app, web and mobile, backed by cloud sandboxes and persistent memory. Model choice is moving to the platform too: Copilot Fusion routes work across models for you, while new local options and sandboxes give you more control on your own machine. Automations, Agent Merge and stronger code review take on more of the routine work.</description>

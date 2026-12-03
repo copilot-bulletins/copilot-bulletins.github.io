@@ -7,6 +7,13 @@
     <language>english</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/english/monthly/devs/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly #9 — November 2026 · Devs Edition</title>
+      <link>https://copilot-bulletins.github.io/#en/monthly/devs/9</link>
+      <description>November extended Copilot's reach beyond the editor. Agents can now operate a browser and work across more IDEs and repository hosts. Reviews got smarter about where to spend effort, and new tools let you test your own customizations. For developers, this means more work you can delegate, with better checks on what comes back.</description>
+      <pubDate>Tue, 01 Dec 2026 07:19:58 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#en/monthly/devs/9</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly #8 — October 2026 · Devs Edition</title>
       <link>https://copilot-bulletins.github.io/#en/monthly/devs/8</link>
       <description>October shifted Copilot from single-session assistance toward coordinated agent systems. Model routing, multi-repository projects, shared automations and merge-blocker fixing now run continuously across the app, IDEs, CLI and cloud. For developers, the practical change is less time choosing models and babysitting tasks, and more time reviewing outcomes and setting direction.</description>

@@ -7,6 +7,13 @@
     <language>english</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/english/monthly/decision-makers/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly #9 — November 2026 · Decision-Makers Edition</title>
+      <link>https://copilot-bulletins.github.io/#en/monthly/decision-makers/9</link>
+      <description>November centered on accountability for AI-driven development. As agents produce more code, GitHub focused on proving value and managing risk: independent benchmarks, deeper review quality, and impact data leaders can act on. Governance now extends beyond GitHub into enterprise control planes, so AI adoption can scale with the same oversight as any business-critical system.</description>
+      <pubDate>Tue, 01 Dec 2026 07:24:00 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#en/monthly/decision-makers/9</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly #8 — October 2026 · Decision-Makers Edition</title>
       <link>https://copilot-bulletins.github.io/#en/monthly/decision-makers/8</link>
       <description>October, anchored by GitHub Universe, moved Copilot from a per-seat add-on to a platform capability with usage-based economics. The focus shifted to completed work rather than generated code. Agents now orchestrate models, review code, and run shared team workflows. Leaders also gained new levers to compare adoption and manage cost.</description>

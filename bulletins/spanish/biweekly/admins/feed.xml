@@ -7,6 +7,13 @@
     <language>spanish</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/spanish/biweekly/admins/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Biweekly #18 — Del 15 de noviembre al 30 de noviembre de 2026 · Admins Edition</title>
+      <link>https://copilot-bulletins.github.io/#es/biweekly/admins/18</link>
+      <description>Esta quincena, la gobernanza se ha desplazado hacia los propios agentes: los administradores pueden decidir de dónde proceden las personalizaciones, auditar la actividad de Copilot en todos sus clientes y aplicar detección de secretos antes del merge. Para los equipos de administración, esto significa más control centralizado sin bloquear capacidades, aunque también obliga a revisar las políticas y la facturación antes de fin de año.</description>
+      <pubDate>Tue, 01 Dec 2026 07:22:58 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#es/biweekly/admins/18</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Biweekly #17 — Del 1 de noviembre al 14 de noviembre de 2026 · Admins Edition</title>
       <link>https://copilot-bulletins.github.io/#es/biweekly/admins/17</link>
       <description>Esta quincena, la visibilidad operativa domina: las métricas de uso distinguen ahora el tráfico de modelos propios, miden el impacto real de la revisión de código y detectan brechas de telemetría. Al mismo tiempo, más configuraciones pasan a la API. Para los administradores, esto significa gobernar Copilot con datos más fiables y automatizar sin depender de la interfaz.</description>

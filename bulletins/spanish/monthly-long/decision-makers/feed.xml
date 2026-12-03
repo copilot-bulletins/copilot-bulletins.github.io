@@ -7,6 +7,13 @@
     <language>spanish</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/spanish/monthly-long/decision-makers/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly (Long) #9 — Noviembre 2026 · Decision-Makers Edition</title>
+      <link>https://copilot-bulletins.github.io/#es/monthly-long/decision-makers/9</link>
+      <description>Noviembre, marcado por Microsoft Ignite, consolidó a Copilot como una plataforma de agentes medible y gobernable. La orquestación multimodelo demostró resultados competitivos en benchmarks públicos con costes muy inferiores, mientras la revisión de código ganó profundidad, detección de secretos y métricas de resultado por repositorio. Para la dirección, el mensaje es claro: el valor de Copilot ya puede demostrarse con datos, auditarse desde las herramientas de control corporativas y extenderse a entornos existentes como Azure DevOps o GitHub Enterprise Server, sin renunciar al control de costes ni a la seguridad.</description>
+      <pubDate>Tue, 01 Dec 2026 07:25:43 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#es/monthly-long/decision-makers/9</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly (Long) #8 — Octubre 2026 · Decision-Makers Edition</title>
       <link>https://copilot-bulletins.github.io/#es/monthly-long/decision-makers/8</link>
       <description>Octubre, marcado por GitHub Universe, consolida un cambio de modelo: Copilot deja de ser una licencia adicional para convertirse en una capacidad de la plataforma, facturada por consumo real. Al mismo tiempo, GitHub apuesta por la orquestación inteligente de modelos y por agentes que trabajan en la nube, de forma continua y en cualquier superficie. Para los responsables de decisión, la consecuencia es doble: más palancas para controlar el coste por tarea y nuevas métricas para comparar la adopción con la de sus pares. La calidad y la seguridad avanzan en paralelo, con revisiones y correcciones automatizadas más exhaustivas.</description>

@@ -7,6 +7,13 @@
     <language>french</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/french/biweekly/admins/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Biweekly #18 — Du 15 novembre au 30 novembre 2026 · Admins Edition</title>
+      <link>https://copilot-bulletins.github.io/#fr/biweekly/admins/18</link>
+      <description>Cette quinzaine renforce le contrôle des administrateurs sur des agents de plus en plus autonomes : traçabilité des sessions dans les outils de sécurité d'entreprise, gouvernance centralisée des personnalisations et mesure concrète de l'efficacité des revues. L'enjeu est clair : étendre l'usage de Copilot sans perdre en visibilité, en conformité ni en maîtrise des coûts.</description>
+      <pubDate>Tue, 01 Dec 2026 07:22:17 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#fr/biweekly/admins/18</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Biweekly #17 — Du 1er novembre au 14 novembre 2026 · Admins Edition</title>
       <link>https://copilot-bulletins.github.io/#fr/biweekly/admins/17</link>
       <description>Cette quinzaine, Copilot devient plus pilotable par programmation. Les réglages de revue de code, l'attribution des licences et la qualité des métriques sont désormais accessibles par API. Pour les administrateurs, cela permet d'automatiser la gouvernance à grande échelle, de fiabiliser les tableaux de bord d'adoption et de mieux maîtriser les modèles utilisés, notamment leurs conditions de rétention des données.</description>

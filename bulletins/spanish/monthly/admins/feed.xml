@@ -7,6 +7,13 @@
     <language>spanish</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/spanish/monthly/admins/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly #9 — Noviembre 2026 · Admins Edition</title>
+      <link>https://copilot-bulletins.github.io/#es/monthly/admins/9</link>
+      <description>Noviembre consolida a Copilot como una plataforma gobernable de extremo a extremo. Los administradores ganan control sobre el origen de las personalizaciones, visibilidad medible del impacto de la revisión de código y nuevas vías de auditoría y seguridad. Para los equipos de plataforma, esto significa escalar la adopción con políticas claras y datos verificables, no con suposiciones.</description>
+      <pubDate>Tue, 01 Dec 2026 07:23:28 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#es/monthly/admins/9</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly #8 — Octubre 2026 · Admins Edition</title>
       <link>https://copilot-bulletins.github.io/#es/monthly/admins/8</link>
       <description>Octubre consolida la gobernanza centralizada de Copilot. Las licencias se simplifican en torno a un presupuesto de empresa, las políticas por defecto y de modelos se vuelven programables, y los agentes locales quedan sujetos a controles que el desarrollador no puede debilitar. Para los administradores, esto significa menos configuración manual y más visibilidad sobre el uso real.</description>

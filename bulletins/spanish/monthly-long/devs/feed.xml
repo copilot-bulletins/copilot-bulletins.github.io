@@ -7,6 +7,13 @@
     <language>spanish</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/spanish/monthly-long/devs/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly (Long) #8 — Noviembre 2026 · Devs Edition</title>
+      <link>https://copilot-bulletins.github.io/#es/monthly-long/devs/8</link>
+      <description>Noviembre, marcado por Microsoft Ignite, confirma una tendencia: Copilot sale del editor para actuar en el entorno real del desarrollador, ya sea el navegador, Azure DevOps, GitHub Enterprise Server o servicios externos conectados por MCP. Al mismo tiempo, la calidad gana peso frente al volumen: revisiones de código que ajustan su profundidad al riesgo, detección de secretos antes del merge y evals para medir si una personalización realmente funciona. Para los equipos de desarrollo, esto significa menos cambios de contexto y más control sobre lo que hacen los agentes, con una oferta de modelos que se renueva rápidamente.</description>
+      <pubDate>Tue, 01 Dec 2026 07:21:40 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#es/monthly-long/devs/8</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly (Long) #7 — Octubre 2026 · Devs Edition</title>
       <link>https://copilot-bulletins.github.io/#es/monthly-long/devs/7</link>
       <description>Octubre, marcado por GitHub Universe, consolida a Copilot como un sistema de agentes que trabaja en paralelo contigo. La selección de modelos pasa a ser automática y orquestada, las sesiones se ejecutan en sandboxes en la nube y continúan en cualquier superficie, y los flujos recurrentes se convierten en automatizaciones compartidas por el equipo. Al mismo tiempo, el contexto se vuelve persistente: memoria, conectores verificados y revisiones de código más exhaustivas. Para los desarrolladores, esto significa menos configuración repetitiva y más tiempo dedicado a validar resultados en lugar de dirigir cada paso.</description>

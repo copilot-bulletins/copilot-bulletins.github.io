@@ -7,6 +7,13 @@
     <language>english</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/english/monthly-long/decision-makers/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly (Long) #9 — November 2026 · Decision-Makers Edition</title>
+      <link>https://copilot-bulletins.github.io/#en/monthly-long/decision-makers/9</link>
+      <description>November centred on trust in AI at scale. As agents produce more code, GitHub is investing in the controls around them: deeper, multi-model code review, secret detection built into agent workflows, and outcome metrics that show whether AI feedback is acted on. The second theme is reach. Copilot increasingly meets teams where they already work, including Azure DevOps, Enterprise Server, Microsoft identity and monitoring, chat tools and more IDEs. For leaders, this means measurable quality gains and easier governance, without forcing changes to existing toolchains.</description>
+      <pubDate>Tue, 01 Dec 2026 07:25:04 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#en/monthly-long/decision-makers/9</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly (Long) #8 — October 2026 · Decision-Makers Edition</title>
       <link>https://copilot-bulletins.github.io/#en/monthly-long/decision-makers/8</link>
       <description>October was defined by GitHub Universe, where GitHub positioned itself as an end-to-end software delivery system for developers working alongside agents. The commercial model shifted too: Copilot is now included with GitHub Enterprise, with spending managed through AI credit budgets rather than seat counts. Three threads connect the month's announcements: cost-aware model orchestration, agents that run unattended across tools and repositories, and stronger guardrails around review, security and measurement. For leaders, the question is moving from "should we adopt agents?" to "how do we govern, budget and benchmark them?"</description>

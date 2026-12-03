@@ -7,6 +7,13 @@
     <language>spanish</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/spanish/biweekly/devs/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Biweekly #18 — Del 15 de noviembre al 30 de noviembre de 2026 · Devs Edition</title>
+      <link>https://copilot-bulletins.github.io/#es/biweekly/devs/18</link>
+      <description>Esta quincena, Copilot amplía su capacidad de actuar fuera del editor: navega el navegador, se conecta a más servicios externos y revisa código con más contexto. Al mismo tiempo, llegan herramientas para medir si tus personalizaciones funcionan. Para los desarrolladores, significa delegar tareas más completas al agente y validar con datos que tu configuración realmente aporta valor.</description>
+      <pubDate>Tue, 01 Dec 2026 07:21:03 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#es/biweekly/devs/18</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Biweekly #17 — Del 1 de noviembre al 14 de noviembre de 2026 · Devs Edition</title>
       <link>https://copilot-bulletins.github.io/#es/biweekly/devs/17</link>
       <description>Esta quincena, Copilot llega a más entornos de trabajo de los desarrolladores. Se integra en entornos nativos de terceros, y el catálogo de modelos se renueva con varias opciones más capaces o más rápidas. Para los desarrolladores, esto significa elegir el agente y el modelo adecuados sin cambiar de herramienta ni de suscripción, y planificar las migraciones de modelos antes de diciembre.</description>

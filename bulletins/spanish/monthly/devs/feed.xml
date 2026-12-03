@@ -7,6 +7,13 @@
     <language>spanish</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/spanish/monthly/devs/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly #9 — Noviembre 2026 · Devs Edition</title>
+      <link>https://copilot-bulletins.github.io/#es/monthly/devs/9</link>
+      <description>Noviembre consolida a Copilot como un agente que actúa fuera del editor: navega por el navegador, se conecta a más servicios y revisa código con un esfuerzo ajustado al riesgo. Para los desarrolladores, el foco pasa de escribir prompts a delegar tareas completas y medir con evaluaciones si sus personalizaciones realmente mejoran los resultados.</description>
+      <pubDate>Tue, 01 Dec 2026 07:21:44 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#es/monthly/devs/9</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly #8 — Octubre 2026 · Devs Edition</title>
       <link>https://copilot-bulletins.github.io/#es/monthly/devs/8</link>
       <description>Octubre, marcado por GitHub Universe, consolida a Copilot como un sistema de agentes y no solo como un asistente en el editor. La selección de modelos, la ejecución en la nube y la integración con herramientas externas se automatizan cada vez más. Para los desarrolladores, esto implica delegar tareas completas y dedicar más tiempo a revisar y decidir.</description>

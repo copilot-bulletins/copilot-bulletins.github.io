@@ -7,6 +7,13 @@
     <language>english</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/english/biweekly/admins/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Biweekly #18 — November 15 to November 30, 2026 · Admins Edition</title>
+      <link>https://copilot-bulletins.github.io/#en/biweekly/admins/18</link>
+      <description>This period focused on centralized control over how Copilot is extended and monitored. Admins gain finer authority over which customizations reach users, new audit streams into existing security tooling, and repository-level evidence of review effectiveness. Several billing and model changes also carry near-term deadlines, so policy reviews this month avoid surprises in January.</description>
+      <pubDate>Tue, 01 Dec 2026 07:21:17 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#en/biweekly/admins/18</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Biweekly #17 — November 1 to November 14, 2026 · Admins Edition</title>
       <link>https://copilot-bulletins.github.io/#en/biweekly/admins/17</link>
       <description>This period centered on visibility and programmatic control. Usage metrics now show whether AI feedback is acted on, where telemetry is missing and how self-managed models are used, while more settings move to APIs and GitHub Apps. For admins, this means fewer reporting gaps and governance that can be automated rather than managed by hand.</description>

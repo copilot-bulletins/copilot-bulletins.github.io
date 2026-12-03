@@ -7,6 +7,13 @@
     <language>spanish</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/spanish/monthly-long/admins/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly (Long) #9 — Noviembre 2026 · Admins Edition</title>
+      <link>https://copilot-bulletins.github.io/#es/monthly-long/admins/9</link>
+      <description>Noviembre consolidó el control administrativo sobre un Copilot cada vez más agéntico. Las personalizaciones, los plugins y la revisión de código pasan a gestionarse con políticas centralizadas, APIs y valores por defecto por equipo, mientras la observabilidad gana profundidad: métricas por repositorio, datos de BYOK y señales sobre lagunas de telemetría. La seguridad y la identidad se integran en el flujo de trabajo, con detección de secretos antes del merge, auditoría en el plano de control de Microsoft e inicio de sesión corporativo. Para los administradores, el reto es revisar políticas y presupuestos antes de los cambios de diciembre.</description>
+      <pubDate>Tue, 01 Dec 2026 07:24:56 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#es/monthly-long/admins/9</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly (Long) #8 — Octubre 2026 · Admins Edition</title>
       <link>https://copilot-bulletins.github.io/#es/monthly-long/admins/8</link>
       <description>Octubre traslada el centro de la administración de Copilot de las licencias al consumo. El nuevo modelo incluido en GitHub Enterprise, la facturación de code review a nivel de organización y los límites de créditos en Automations convierten el presupuesto en la palanca principal de gestión. Al mismo tiempo, la gobernanza se vuelve más programable y verificable: APIs de políticas de modelos, managed settings que fallan en modo cerrado, sandboxing local y métricas que identifican cada herramienta y personalización. Para los administradores, el reto es menos habilitar funciones y más definir políticas, presupuestos y visibilidad desde el principio.</description>

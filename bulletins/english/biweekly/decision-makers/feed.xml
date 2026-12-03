@@ -7,6 +7,13 @@
     <language>english</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/english/biweekly/decision-makers/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Biweekly #17 — November 15 to November 30, 2026 · Decision-Makers Edition</title>
+      <link>https://copilot-bulletins.github.io/#en/biweekly/decision-makers/17</link>
+      <description>The second half of November, shaped by Microsoft Ignite, centered on measurable AI value. GitHub published independent benchmark results, added outcome metrics for automated review and extended Copilot into Microsoft governance and Azure DevOps tooling. For leaders, this makes it easier to justify AI investment with evidence and to adopt Copilot within existing enterprise controls.</description>
+      <pubDate>Tue, 01 Dec 2026 07:23:40 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#en/biweekly/decision-makers/17</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Biweekly #16 — November 1 to November 14, 2026 · Decision-Makers Edition</title>
       <link>https://copilot-bulletins.github.io/#en/biweekly/decision-makers/16</link>
       <description>Measurement caught up with adoption this fortnight. GitHub extended Copilot reporting to show how chat, agents, code review feedback and bring-your-own-key models are actually used, while widening access across new tools and frontier models. For leaders, the conversation shifts from whether teams use Copilot to where it delivers measurable value.</description>
