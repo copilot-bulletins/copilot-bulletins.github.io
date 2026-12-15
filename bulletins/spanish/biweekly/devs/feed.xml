@@ -7,6 +7,13 @@
     <language>spanish</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/spanish/biweekly/devs/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Biweekly #19 — Del 1 de diciembre al 14 de diciembre de 2026 · Devs Edition</title>
+      <link>https://copilot-bulletins.github.io/#es/biweekly/devs/19</link>
+      <description>Esta quincena, Copilot se centra en que los agentes trabajen con más eficiencia y contexto: menos idas y vueltas con el modelo, más acceso a herramientas externas y revisiones de código más enfocadas. Para los desarrolladores, esto se traduce en tareas de varios pasos más rápidas, menos ruido en el contexto y en las pull requests, y flujos que dependen menos de cambiar de herramienta.</description>
+      <pubDate>Tue, 15 Dec 2026 07:14:07 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#es/biweekly/devs/19</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Biweekly #18 — Del 15 de noviembre al 30 de noviembre de 2026 · Devs Edition</title>
       <link>https://copilot-bulletins.github.io/#es/biweekly/devs/18</link>
       <description>Esta quincena, Copilot amplía su capacidad de actuar fuera del editor: navega el navegador, se conecta a más servicios externos y revisa código con más contexto. Al mismo tiempo, llegan herramientas para medir si tus personalizaciones funcionan. Para los desarrolladores, significa delegar tareas más completas al agente y validar con datos que tu configuración realmente aporta valor.</description>

@@ -7,6 +7,13 @@
     <language>french</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/french/biweekly/admins/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Biweekly #19 — Du 1er décembre au 14 décembre 2026 · Admins Edition</title>
+      <link>https://copilot-bulletins.github.io/#fr/biweekly/admins/19</link>
+      <description>La visibilité sur l'usage et les coûts de Copilot s'affine nettement : métriques par utilisateur, détail des tokens par modèle et comptage corrigé donnent aux administrateurs des données plus fiables pour piloter l'adoption et le budget. En parallèle, la revue de code intègre davantage de contrôles de sécurité, renforçant la gouvernance dès la pull request.</description>
+      <pubDate>Tue, 15 Dec 2026 07:15:30 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#fr/biweekly/admins/19</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Biweekly #18 — Du 15 novembre au 30 novembre 2026 · Admins Edition</title>
       <link>https://copilot-bulletins.github.io/#fr/biweekly/admins/18</link>
       <description>Cette quinzaine renforce le contrôle des administrateurs sur des agents de plus en plus autonomes : traçabilité des sessions dans les outils de sécurité d'entreprise, gouvernance centralisée des personnalisations et mesure concrète de l'efficacité des revues. L'enjeu est clair : étendre l'usage de Copilot sans perdre en visibilité, en conformité ni en maîtrise des coûts.</description>

@@ -7,6 +7,13 @@
     <language>french</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/french/biweekly/devs/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Biweekly #19 — Du 1er décembre au 14 décembre 2026 · Devs Edition</title>
+      <link>https://copilot-bulletins.github.io/#fr/biweekly/devs/19</link>
+      <description>Cette quinzaine, Copilot réduit le coût des tâches d'agent : moins d'allers-retours avec le modèle, des appels de décision plus légers et des modèles plus économes en tokens. Les agents accèdent aussi à davantage d'outils externes et d'environnements. Pour les développeurs, cela signifie des workflows multi-étapes plus rapides et plus faciles à automatiser.</description>
+      <pubDate>Tue, 15 Dec 2026 07:14:06 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#fr/biweekly/devs/19</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Biweekly #18 — Du 15 novembre au 30 novembre 2026 · Devs Edition</title>
       <link>https://copilot-bulletins.github.io/#fr/biweekly/devs/18</link>
       <description>Cette quinzaine, Copilot sort de l'éditeur : l'agent peut désormais piloter votre navigateur, interroger vos services tiers et vérifier son propre travail avant le merge. Pour les développeurs, cela signifie moins d'allers-retours entre outils et des garde-fous intégrés au flux de travail, de la revue de code à la détection de secrets.</description>

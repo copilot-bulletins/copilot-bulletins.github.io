@@ -7,6 +7,13 @@
     <language>english</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/english/biweekly/devs/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Biweekly #19 — December 1 to December 14, 2026 · Devs Edition</title>
+      <link>https://copilot-bulletins.github.io/#en/biweekly/devs/19</link>
+      <description>Agents are getting more efficient and better connected. In the first half of December, Copilot reduced model round trips, added cheap structured decisions, and connected to more external tools and services. For developers, this means multi-step tasks finish faster and use fewer tokens. More of the workflow, from browser testing to dependency checks, now runs in one session.</description>
+      <pubDate>Tue, 15 Dec 2026 07:13:32 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#en/biweekly/devs/19</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Biweekly #18 — November 15 to November 30, 2026 · Devs Edition</title>
       <link>https://copilot-bulletins.github.io/#en/biweekly/devs/18</link>
       <description>This period, Copilot agents moved closer to where developers work: browsers, external services, and team-shared tooling. Developers also got better ways to check that their own customizations behave as intended. This means less context switching, less setup to repeat, and more evidence when deciding what to keep in your Copilot setup.</description>

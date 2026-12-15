@@ -7,6 +7,13 @@
     <language>english</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/english/biweekly/admins/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Biweekly #19 — December 1 to December 14, 2026 · Admins Edition</title>
+      <link>https://copilot-bulletins.github.io/#en/biweekly/admins/19</link>
+      <description>This period gave admins better ways to see and control Copilot usage. Usage data is more granular and more accurate. Pull request checks now cover more security and compliance needs. App-based access now follows organization policy. Together, these changes make it easier to measure adoption, audit spend and govern automated Copilot use without relying on individual user credentials.</description>
+      <pubDate>Tue, 15 Dec 2026 07:13:33 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#en/biweekly/admins/19</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Biweekly #18 — November 15 to November 30, 2026 · Admins Edition</title>
       <link>https://copilot-bulletins.github.io/#en/biweekly/admins/18</link>
       <description>This period focused on centralized control over how Copilot is extended and monitored. Admins gain finer authority over which customizations reach users, new audit streams into existing security tooling, and repository-level evidence of review effectiveness. Several billing and model changes also carry near-term deadlines, so policy reviews this month avoid surprises in January.</description>
