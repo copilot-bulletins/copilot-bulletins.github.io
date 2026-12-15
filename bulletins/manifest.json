@@ -1,5 +1,104 @@
 [
   {
+    "number": 745,
+    "title": "Copilot Bulletin Biweekly #18 — December 1 to December 14, 2026 · Decision-Makers Edition",
+    "language": "english",
+    "period": "biweekly",
+    "audience": "decision-makers",
+    "file": "bulletins/english/biweekly/decision-makers/18.html",
+    "createdAt": "2026-12-15T07:15:56Z",
+    "description": "The first half of December focused on measurement and control. GitHub expanded what leaders can track about Copilot's contribution to delivery, added supply-chain checks earlier in the review process, and gave organizations governed ways to run agents and new models. Together, these updates help teams scale AI adoption with clearer accountability for cost, risk, and outcomes.",
+    "edition": 18
+  },
+  {
+    "number": 744,
+    "title": "Copilot Bulletin Biweekly #18 — Del 1 de diciembre al 14 de diciembre de 2026 · Decision-Makers Edition",
+    "language": "spanish",
+    "period": "biweekly",
+    "audience": "decision-makers",
+    "file": "bulletins/spanish/biweekly/decision-makers/18.html",
+    "createdAt": "2026-12-15T07:15:49Z",
+    "description": "Copilot se consolida como plataforma de trabajo empresarial que va más allá del código: se integra con herramientas ofimáticas y de negocio, refuerza el control de riesgos antes de fusionar cambios y ofrece métricas más precisas por usuario. Para la dirección, esto significa mayor alcance del valor generado y una base de datos más fiable para medir el retorno.",
+    "edition": 18
+  },
+  {
+    "number": 743,
+    "title": "Copilot Bulletin Biweekly #19 — Du 1er décembre au 14 décembre 2026 · Decision-Makers Edition",
+    "language": "french",
+    "period": "biweekly",
+    "audience": "decision-makers",
+    "file": "bulletins/french/biweekly/decision-makers/19.html",
+    "createdAt": "2026-12-15T07:15:48Z",
+    "description": "Cette quinzaine, Copilot s'étend au-delà du code et devient plus facile à piloter. Il s'invite dans les documents Office et les outils métiers, renforce le contrôle des risques dès la pull request, et offre des métriques par utilisateur pour mesurer l'impact réel. Pour les décideurs, l'enjeu est clair : élargir l'usage tout en gardant gouvernance et visibilité sur le retour sur investissement.",
+    "edition": 19
+  },
+  {
+    "number": 742,
+    "title": "Copilot Bulletin Biweekly #19 — Du 1er décembre au 14 décembre 2026 · Admins Edition",
+    "language": "french",
+    "period": "biweekly",
+    "audience": "admins",
+    "file": "bulletins/french/biweekly/admins/19.html",
+    "createdAt": "2026-12-15T07:15:30Z",
+    "description": "La visibilité sur l'usage et les coûts de Copilot s'affine nettement : métriques par utilisateur, détail des tokens par modèle et comptage corrigé donnent aux administrateurs des données plus fiables pour piloter l'adoption et le budget. En parallèle, la revue de code intègre davantage de contrôles de sécurité, renforçant la gouvernance dès la pull request.",
+    "edition": 19
+  },
+  {
+    "number": 741,
+    "title": "Copilot Bulletin Biweekly #19 — Del 1 de diciembre al 14 de diciembre de 2026 · Admins Edition",
+    "language": "spanish",
+    "period": "biweekly",
+    "audience": "admins",
+    "file": "bulletins/spanish/biweekly/admins/19.html",
+    "createdAt": "2026-12-15T07:15:20Z",
+    "description": "Esta quincena, GitHub refuerza la visibilidad y el control sobre el uso de Copilot. Las métricas ganan precisión y detalle por usuario y por modelo, la revisión de código incorpora controles de la cadena de suministro y los agentes automatizados obtienen una identidad propia de organización. Para los administradores, esto significa medir con más fiabilidad y gobernar con menos fricción.",
+    "edition": 19
+  },
+  {
+    "number": 740,
+    "title": "Copilot Bulletin Biweekly #19 — Del 1 de diciembre al 14 de diciembre de 2026 · Devs Edition",
+    "language": "spanish",
+    "period": "biweekly",
+    "audience": "devs",
+    "file": "bulletins/spanish/biweekly/devs/19.html",
+    "createdAt": "2026-12-15T07:14:07Z",
+    "description": "Esta quincena, Copilot se centra en que los agentes trabajen con más eficiencia y contexto: menos idas y vueltas con el modelo, más acceso a herramientas externas y revisiones de código más enfocadas. Para los desarrolladores, esto se traduce en tareas de varios pasos más rápidas, menos ruido en el contexto y en las pull requests, y flujos que dependen menos de cambiar de herramienta.",
+    "edition": 19
+  },
+  {
+    "number": 739,
+    "title": "Copilot Bulletin Biweekly #19 — Du 1er décembre au 14 décembre 2026 · Devs Edition",
+    "language": "french",
+    "period": "biweekly",
+    "audience": "devs",
+    "file": "bulletins/french/biweekly/devs/19.html",
+    "createdAt": "2026-12-15T07:14:06Z",
+    "description": "Cette quinzaine, Copilot réduit le coût des tâches d'agent : moins d'allers-retours avec le modèle, des appels de décision plus légers et des modèles plus économes en tokens. Les agents accèdent aussi à davantage d'outils externes et d'environnements. Pour les développeurs, cela signifie des workflows multi-étapes plus rapides et plus faciles à automatiser.",
+    "edition": 19
+  },
+  {
+    "number": 738,
+    "title": "Copilot Bulletin Biweekly #19 — December 1 to December 14, 2026 · Admins Edition",
+    "language": "english",
+    "period": "biweekly",
+    "audience": "admins",
+    "file": "bulletins/english/biweekly/admins/19.html",
+    "createdAt": "2026-12-15T07:13:33Z",
+    "description": "This period gave admins better ways to see and control Copilot usage. Usage data is more granular and more accurate. Pull request checks now cover more security and compliance needs. App-based access now follows organization policy. Together, these changes make it easier to measure adoption, audit spend and govern automated Copilot use without relying on individual user credentials.",
+    "edition": 19
+  },
+  {
+    "number": 737,
+    "title": "Copilot Bulletin Biweekly #19 — December 1 to December 14, 2026 · Devs Edition",
+    "language": "english",
+    "period": "biweekly",
+    "audience": "devs",
+    "file": "bulletins/english/biweekly/devs/19.html",
+    "createdAt": "2026-12-15T07:13:32Z",
+    "description": "Agents are getting more efficient and better connected. In the first half of December, Copilot reduced model round trips, added cheap structured decisions, and connected to more external tools and services. For developers, this means multi-step tasks finish faster and use fewer tokens. More of the workflow, from browser testing to dependency checks, now runs in one session.",
+    "edition": 19
+  },
+  {
     "number": 736,
     "title": "Copilot Bulletin Monthly (Long) #9 — Noviembre 2026 · Decision-Makers Edition",
     "language": "spanish",
