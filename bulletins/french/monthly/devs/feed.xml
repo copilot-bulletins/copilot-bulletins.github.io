@@ -7,6 +7,13 @@
     <language>french</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/french/monthly/devs/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly #10 — Décembre 2026 · Devs Edition</title>
+      <link>https://copilot-bulletins.github.io/#fr/monthly/devs/10</link>
+      <description>En décembre, Copilot a surtout progressé dans le cloud. Les sessions distantes ressemblent désormais à un poste local que le développeur peut inspecter et piloter. Les agents enchaînent aussi davantage d'outils sans intervention humaine. Pour les développeurs, il devient plus réaliste de confier une tâche de bout en bout, puis de vérifier le travail dans le même environnement.</description>
+      <pubDate>Fri, 01 Jan 2027 07:13:18 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#fr/monthly/devs/10</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly #9 — Novembre 2026 · Devs Edition</title>
       <link>https://copilot-bulletins.github.io/#fr/monthly/devs/9</link>
       <description>En novembre, Copilot étend son terrain d'action : l'agent sort de l'éditeur pour piloter le navigateur, se connecter à davantage de services externes et s'installer dans de nouveaux IDE. En parallèle, la revue de code devient plus contextuelle et le choix de modèles s'élargit. Pour les développeurs, cela signifie moins de changements d'outil et davantage de tâches déléguées de bout en bout.</description>

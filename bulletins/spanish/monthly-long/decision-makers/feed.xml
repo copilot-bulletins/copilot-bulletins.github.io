@@ -7,6 +7,13 @@
     <language>spanish</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/spanish/monthly-long/decision-makers/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly (Long) #10 — Diciembre 2026 · Decision-Makers Edition</title>
+      <link>https://copilot-bulletins.github.io/#es/monthly-long/decision-makers/10</link>
+      <description>Diciembre consolida el paso de asistentes individuales a flujos de trabajo agénticos gobernados a escala. Los agentes ya no solo escriben código: lo revisan, lo prueban en entornos en la nube y resuelven lo que bloquea una fusión, con políticas que se despliegan a nivel de organización. En paralelo, GitHub refuerza la previsibilidad económica: selección automática de modelos orientada al coste, métricas por usuario y desglose de tokens por modelo. Para la dirección, esto significa poder escalar la adopción con datos para medir el retorno y controles claros sobre el gasto.</description>
+      <pubDate>Fri, 01 Jan 2027 07:18:12 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#es/monthly-long/decision-makers/10</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly (Long) #9 — Noviembre 2026 · Decision-Makers Edition</title>
       <link>https://copilot-bulletins.github.io/#es/monthly-long/decision-makers/9</link>
       <description>Noviembre, marcado por Microsoft Ignite, consolidó a Copilot como una plataforma de agentes medible y gobernable. La orquestación multimodelo demostró resultados competitivos en benchmarks públicos con costes muy inferiores, mientras la revisión de código ganó profundidad, detección de secretos y métricas de resultado por repositorio. Para la dirección, el mensaje es claro: el valor de Copilot ya puede demostrarse con datos, auditarse desde las herramientas de control corporativas y extenderse a entornos existentes como Azure DevOps o GitHub Enterprise Server, sin renunciar al control de costes ni a la seguridad.</description>

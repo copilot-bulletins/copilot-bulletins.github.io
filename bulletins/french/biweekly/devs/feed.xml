@@ -7,6 +7,13 @@
     <language>french</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/french/biweekly/devs/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Biweekly #20 — Du 15 décembre au 31 décembre 2026 · Devs Edition</title>
+      <link>https://copilot-bulletins.github.io/#fr/biweekly/devs/20</link>
+      <description>Cette quinzaine, le sandbox cloud de Copilot devient un véritable environnement de travail : exécution et test d'applications, terminal, fichiers, réseau interne et personnalisations personnelles y sont désormais disponibles. Pour les développeurs, déléguer une tâche à l'agent ne signifie plus perdre en visibilité : vous pouvez inspecter, tester et corriger son travail comme en local.</description>
+      <pubDate>Fri, 01 Jan 2027 07:12:11 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#fr/biweekly/devs/20</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Biweekly #19 — Du 1er décembre au 14 décembre 2026 · Devs Edition</title>
       <link>https://copilot-bulletins.github.io/#fr/biweekly/devs/19</link>
       <description>Cette quinzaine, Copilot réduit le coût des tâches d'agent : moins d'allers-retours avec le modèle, des appels de décision plus légers et des modèles plus économes en tokens. Les agents accèdent aussi à davantage d'outils externes et d'environnements. Pour les développeurs, cela signifie des workflows multi-étapes plus rapides et plus faciles à automatiser.</description>

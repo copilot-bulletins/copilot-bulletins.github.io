@@ -7,6 +7,13 @@
     <language>spanish</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/spanish/biweekly/decision-makers/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Biweekly #19 — Del 15 de diciembre al 31 de diciembre de 2026 · Decision-Makers Edition</title>
+      <link>https://copilot-bulletins.github.io/#es/biweekly/decision-makers/19</link>
+      <description>Esta quincena, GitHub ha apostado por la eficiencia operativa: la orquestación inteligente de modelos reduce el coste y el consumo energético, mientras que la revisión de código y la preparación de pull requests se automatizan a escala de organización. Para los líderes, el mensaje es claro: más trabajo entregado por cada euro y cada vatio, con controles de gobernanza ya integrados.</description>
+      <pubDate>Fri, 01 Jan 2027 07:16:48 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#es/biweekly/decision-makers/19</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Biweekly #18 — Del 1 de diciembre al 14 de diciembre de 2026 · Decision-Makers Edition</title>
       <link>https://copilot-bulletins.github.io/#es/biweekly/decision-makers/18</link>
       <description>Copilot se consolida como plataforma de trabajo empresarial que va más allá del código: se integra con herramientas ofimáticas y de negocio, refuerza el control de riesgos antes de fusionar cambios y ofrece métricas más precisas por usuario. Para la dirección, esto significa mayor alcance del valor generado y una base de datos más fiable para medir el retorno.</description>

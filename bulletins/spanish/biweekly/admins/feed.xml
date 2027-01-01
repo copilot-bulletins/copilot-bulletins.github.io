@@ -7,6 +7,13 @@
     <language>spanish</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/spanish/biweekly/admins/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Biweekly #20 — Del 15 de diciembre al 31 de diciembre de 2026 · Admins Edition</title>
+      <link>https://copilot-bulletins.github.io/#es/biweekly/admins/20</link>
+      <description>La segunda quincena de diciembre reforzó el control administrativo sobre una IA cada vez más autónoma: políticas más granulares por superficie y por repositorio, escaneos de seguridad integrados en la revisión de código y métricas de uso más fiables. Para los administradores, el mensaje es claro: más capacidades agénticas, pero también más palancas para gobernar costes, datos y cumplimiento.</description>
+      <pubDate>Fri, 01 Jan 2027 07:14:13 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#es/biweekly/admins/20</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Biweekly #19 — Del 1 de diciembre al 14 de diciembre de 2026 · Admins Edition</title>
       <link>https://copilot-bulletins.github.io/#es/biweekly/admins/19</link>
       <description>Esta quincena, GitHub refuerza la visibilidad y el control sobre el uso de Copilot. Las métricas ganan precisión y detalle por usuario y por modelo, la revisión de código incorpora controles de la cadena de suministro y los agentes automatizados obtienen una identidad propia de organización. Para los administradores, esto significa medir con más fiabilidad y gobernar con menos fricción.</description>

@@ -7,6 +7,13 @@
     <language>english</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/english/monthly/decision-makers/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly #10 — December 2026 · Decision-Makers Edition</title>
+      <link>https://copilot-bulletins.github.io/#en/monthly/decision-makers/10</link>
+      <description>December put cost and control at the heart of Copilot's agentic push. New analysis with Microsoft's AI for Good Lab showed that orchestrating several models can cut cost and energy, while GitHub made reviews, agents and usage data more predictable for enterprises. For leaders, the message is clear: scaling AI-assisted delivery now comes with the measurement and guardrails to justify it.</description>
+      <pubDate>Fri, 01 Jan 2027 07:15:01 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#en/monthly/decision-makers/10</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly #9 — November 2026 · Decision-Makers Edition</title>
       <link>https://copilot-bulletins.github.io/#en/monthly/decision-makers/9</link>
       <description>November centered on accountability for AI-driven development. As agents produce more code, GitHub focused on proving value and managing risk: independent benchmarks, deeper review quality, and impact data leaders can act on. Governance now extends beyond GitHub into enterprise control planes, so AI adoption can scale with the same oversight as any business-critical system.</description>

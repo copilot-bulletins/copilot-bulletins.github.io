@@ -7,6 +7,13 @@
     <language>french</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/french/monthly-long/admins/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly (Long) #9 — Décembre 2026 · Admins Edition</title>
+      <link>https://copilot-bulletins.github.io/#fr/monthly-long/admins/9</link>
+      <description>Décembre confirme un mouvement de fond : la revue de code par Copilot devient une brique de sécurité à part entière, tandis que l'analyse de l'usage gagne en finesse, jusqu'au niveau de l'utilisateur et du token. En parallèle, la gouvernance s'affine : les modèles exposant davantage de données sont désactivés par défaut, les agents s'activent par politique d'organisation et les services peuvent consommer Copilot sans identité humaine. Pour les administrateurs, l'enjeu est désormais d'ajuster paramètres par défaut, budgets et scripts de reporting avant les échéances de janvier.</description>
+      <pubDate>Fri, 01 Jan 2027 07:15:09 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#fr/monthly-long/admins/9</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly (Long) #8 — Novembre 2026 · Admins Edition</title>
       <link>https://copilot-bulletins.github.io/#fr/monthly-long/admins/8</link>
       <description>En novembre, les annonces Copilot ont surtout porté sur la gouvernance et la mesure. La revue de code gagne en profondeur et intègre la détection de secrets, tandis que de nouvelles métriques permettent de vérifier si ses retours sont réellement appliqués. Côté administration, les contrôles se précisent : origine des personnalisations, valeurs par défaut par équipe, journalisation vers les outils de conformité Microsoft et gestion des licences automatisable. Plusieurs échéances de décembre — facturation de la revue de code et retrait de modèles — demandent une vérification rapide de vos paramètres.</description>

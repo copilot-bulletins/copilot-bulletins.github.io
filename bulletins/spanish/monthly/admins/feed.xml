@@ -7,6 +7,13 @@
     <language>spanish</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/spanish/monthly/admins/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly #10 — Diciembre 2026 · Admins Edition</title>
+      <link>https://copilot-bulletins.github.io/#es/monthly/admins/10</link>
+      <description>En diciembre, el tema principal fue la gobernanza a escala. La revisión de código de Copilot incorpora análisis de seguridad y dependencias, las métricas de uso ganan precisión y las nuevas políticas permiten controlar agentes, aplicaciones y superficies móviles. Los administradores tienen así más visibilidad, más control de costes y menos configuración manual por repositorio.</description>
+      <pubDate>Fri, 01 Jan 2027 07:14:44 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#es/monthly/admins/10</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly #9 — Noviembre 2026 · Admins Edition</title>
       <link>https://copilot-bulletins.github.io/#es/monthly/admins/9</link>
       <description>Noviembre consolida a Copilot como una plataforma gobernable de extremo a extremo. Los administradores ganan control sobre el origen de las personalizaciones, visibilidad medible del impacto de la revisión de código y nuevas vías de auditoría y seguridad. Para los equipos de plataforma, esto significa escalar la adopción con políticas claras y datos verificables, no con suposiciones.</description>

@@ -7,6 +7,13 @@
     <language>english</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/english/biweekly/admins/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Biweekly #20 — December 15 to December 31, 2026 · Admins Edition</title>
+      <link>https://copilot-bulletins.github.io/#en/biweekly/admins/20</link>
+      <description>The second half of December put more Copilot controls in administrators' hands. Agent capabilities can now be enabled through org-wide policies, review costs are tied to effort levels you set, new models come with explicit data retention choices, and usage metrics are now more accurate. Reviewing these default settings in January helps keep AI credit spend and governance predictable.</description>
+      <pubDate>Fri, 01 Jan 2027 07:13:13 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#en/biweekly/admins/20</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Biweekly #19 — December 1 to December 14, 2026 · Admins Edition</title>
       <link>https://copilot-bulletins.github.io/#en/biweekly/admins/19</link>
       <description>This period gave admins better ways to see and control Copilot usage. Usage data is more granular and more accurate. Pull request checks now cover more security and compliance needs. App-based access now follows organization policy. Together, these changes make it easier to measure adoption, audit spend and govern automated Copilot use without relying on individual user credentials.</description>

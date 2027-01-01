@@ -7,6 +7,13 @@
     <language>spanish</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/spanish/biweekly/devs/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Biweekly #20 — Del 15 de diciembre al 31 de diciembre de 2026 · Devs Edition</title>
+      <link>https://copilot-bulletins.github.io/#es/biweekly/devs/20</link>
+      <description>La segunda quincena de diciembre acerca el entorno cloud de Copilot a la experiencia local: los agentes ya pueden ejecutar y probar aplicaciones, y los desarrolladores pueden inspeccionar, depurar y personalizar esas sesiones remotas. Para los equipos de desarrollo, esto significa delegar más tareas completas sin perder visibilidad ni control sobre el trabajo del agente.</description>
+      <pubDate>Fri, 01 Jan 2027 07:12:05 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#es/biweekly/devs/20</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Biweekly #19 — Del 1 de diciembre al 14 de diciembre de 2026 · Devs Edition</title>
       <link>https://copilot-bulletins.github.io/#es/biweekly/devs/19</link>
       <description>Esta quincena, Copilot se centra en que los agentes trabajen con más eficiencia y contexto: menos idas y vueltas con el modelo, más acceso a herramientas externas y revisiones de código más enfocadas. Para los desarrolladores, esto se traduce en tareas de varios pasos más rápidas, menos ruido en el contexto y en las pull requests, y flujos que dependen menos de cambiar de herramienta.</description>

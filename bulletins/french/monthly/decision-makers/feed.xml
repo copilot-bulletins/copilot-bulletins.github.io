@@ -7,6 +7,13 @@
     <language>french</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/french/monthly/decision-makers/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly #9 — Décembre 2026 · Decision-Makers Edition</title>
+      <link>https://copilot-bulletins.github.io/#fr/monthly/decision-makers/9</link>
+      <description>En décembre, GitHub a mis l'accent sur l'efficacité économique de l'IA : orchestration automatique des modèles, revues de code calibrées selon le risque et agents capables de mener une pull request jusqu'à sa fusion. Pour les décideurs, l'enjeu se déplace de l'adoption vers le pilotage : maîtriser le coût par tâche tout en industrialisant la qualité logicielle.</description>
+      <pubDate>Fri, 01 Jan 2027 07:17:16 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#fr/monthly/decision-makers/9</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly #8 — Novembre 2026 · Decision-Makers Edition</title>
       <link>https://copilot-bulletins.github.io/#fr/monthly/decision-makers/8</link>
       <description>En novembre, GitHub a mis l'accent sur la qualité mesurable et la maîtrise des coûts de l'IA. La revue de code s'adapte au risque, l'orchestration multi-modèles est désormais évaluée sur des classements publics, et de nouveaux tableaux de bord relient l'usage aux résultats. Pour les dirigeants, cela permet de piloter Copilot à partir de données concrètes, et non plus d'intuitions.</description>

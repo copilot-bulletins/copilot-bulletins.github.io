@@ -7,6 +7,13 @@
     <language>english</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/english/monthly-long/decision-makers/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly (Long) #10 — December 2026 · Decision-Makers Edition</title>
+      <link>https://copilot-bulletins.github.io/#en/monthly-long/decision-makers/10</link>
+      <description>December moved Copilot from generating code toward operating dependable delivery pipelines. Agents now review, fix, test and merge work with less human orchestration, while model routing is being tuned for cost and energy, not only raw capability. For leaders, the practical shift is economic and organizational: quality gates can be enforced automatically at organization scale, spend is increasingly visible per model and per user, and Copilot is reaching product, planning and document work beyond the IDE. January also brings several policy and default changes worth reviewing now.</description>
+      <pubDate>Fri, 01 Jan 2027 07:17:06 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#en/monthly-long/decision-makers/10</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly (Long) #9 — November 2026 · Decision-Makers Edition</title>
       <link>https://copilot-bulletins.github.io/#en/monthly-long/decision-makers/9</link>
       <description>November centred on trust in AI at scale. As agents produce more code, GitHub is investing in the controls around them: deeper, multi-model code review, secret detection built into agent workflows, and outcome metrics that show whether AI feedback is acted on. The second theme is reach. Copilot increasingly meets teams where they already work, including Azure DevOps, Enterprise Server, Microsoft identity and monitoring, chat tools and more IDEs. For leaders, this means measurable quality gains and easier governance, without forcing changes to existing toolchains.</description>

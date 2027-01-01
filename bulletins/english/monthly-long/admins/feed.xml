@@ -7,6 +7,13 @@
     <language>english</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/english/monthly-long/admins/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Monthly (Long) #10 — December 2026 · Admins Edition</title>
+      <link>https://copilot-bulletins.github.io/#en/monthly-long/admins/10</link>
+      <description>December put cost and risk controls next to Copilot's growing agent capabilities. Review depth, security checks in pull requests and automated merge fixes now come with admin-level switches, spending ceilings and clearer billing attribution. Reporting also matured: usage metrics gained per-user detail, and two counting errors were corrected, which will shift some dashboard trends. For admins, the priority before mid-January is to review default settings, model policies and report parsers so that new defaults do not change costs or data pipelines unexpectedly.</description>
+      <pubDate>Fri, 01 Jan 2027 07:14:41 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#en/monthly-long/admins/10</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Monthly (Long) #9 — November 2026 · Admins Edition</title>
       <link>https://copilot-bulletins.github.io/#en/monthly-long/admins/9</link>
       <description>November gave administrators tighter control over how Copilot is customized, monitored, and billed. Enterprise policies now reach deeper into the agent toolchain, and audit and metrics data increasingly flow into the security platforms many organizations already operate. Measurement also matured: code review outcomes, telemetry gaps, and bring-your-own-key usage are now visible per repository and per user. Several billing defaults, model retirements, and a VS Code runtime change arrive between December and February, so this month is the right time to review policies and settings.</description>

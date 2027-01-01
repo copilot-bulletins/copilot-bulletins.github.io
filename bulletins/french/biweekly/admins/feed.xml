@@ -7,6 +7,13 @@
     <language>french</language>
     <atom:link href="https://copilot-bulletins.github.io/bulletins/french/biweekly/admins/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Copilot Bulletin Biweekly #20 — Du 15 décembre au 31 décembre 2026 · Admins Edition</title>
+      <link>https://copilot-bulletins.github.io/#fr/biweekly/admins/20</link>
+      <description>La revue de code par Copilot et les agents cloud passent à l'échelle de l'organisation : politiques centralisées, niveaux d'effort adaptatifs et détection de secrets en disponibilité générale. Pour les administrateurs, l'enjeu se déplace vers le pilotage : maîtriser la consommation de crédits IA, encadrer la rétention des données des nouveaux modèles et fiabiliser les métriques d'adoption.</description>
+      <pubDate>Fri, 01 Jan 2027 07:13:59 +0000</pubDate>
+      <guid isPermaLink="true">https://copilot-bulletins.github.io/#fr/biweekly/admins/20</guid>
+    </item>
+    <item>
       <title>Copilot Bulletin Biweekly #19 — Du 1er décembre au 14 décembre 2026 · Admins Edition</title>
       <link>https://copilot-bulletins.github.io/#fr/biweekly/admins/19</link>
       <description>La visibilité sur l'usage et les coûts de Copilot s'affine nettement : métriques par utilisateur, détail des tokens par modèle et comptage corrigé donnent aux administrateurs des données plus fiables pour piloter l'adoption et le budget. En parallèle, la revue de code intègre davantage de contrôles de sécurité, renforçant la gouvernance dès la pull request.</description>
