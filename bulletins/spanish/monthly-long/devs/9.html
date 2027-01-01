@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Copilot Bulletin Monthly (Long) #9 — Diciembre 2026 · Devs Edition</title>
+  <style>
+@media (prefers-color-scheme: dark) {
+  body, body > table {
+    background-color: #0d1117 !important;
+  }
+  body > table > tbody > tr > td > table {
+    background-color: #161b22 !important;
+  }
+  td[bgcolor="#24292f"] {
+    background-color: #010409 !important;
+  }
+  p, li, td.content, td.content td {
+    color: #e6edf3 !important;
+  }
+  h3, h4, strong {
+    color: #e6edf3 !important;
+  }
+  h3 {
+    border-bottom-color: #30363d !important;
+  }
+  td[style*="border-bottom"] {
+    border-bottom-color: #30363d !important;
+  }
+  a {
+    color: #58a6ff !important;
+  }
+  hr {
+    border-top-color: #30363d !important;
+  }
+  th {
+    border-color: #30363d !important;
+    background-color: #161b22 !important;
+    color: #e6edf3 !important;
+  }
+  code {
+    background-color: #262c36 !important;
+    color: #e6edf3 !important;
+  }
+}
+</style>
+</head>
+<body style="margin:0; padding:0; background-color:#f6f8fa; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f6f8fa;">
+    <tr>
+      <td align="center" style="padding:0 16px;">
+      </td>
+    </tr>
+    <tr>
+      <td align="center" style="padding:16px 16px 28px 16px;">
+        <table role="presentation" width="720" cellpadding="0" cellspacing="0" style="background-color:#ffffff; border:1px solid #a78bfa; border-radius:8px; max-width:720px;">
+          <!-- Header -->
+          <tr>
+              <td bgcolor="#24292f" style="background-color:#24292f; mso-shading:#24292f; padding:0; border-radius:8px 8px 0 0; font-size:18px; font-weight:600; color:#ffffff; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
+                <img alt="GitHub Copilot Bulletin" width="720" height="84" style="display:block; width:100%; height:auto; min-height:72px; border:0; border-radius:8px 8px 0 0;" src="https://copilot-bulletins.github.io/bulletins/headers/banner.png">
+              </td>
+          </tr>
+          <!-- Subtitle -->
+          <tr>
+            <td style="padding:24px 32px 8px 32px; border-bottom:1px solid #d0d7de;">
+              <p style="margin:0; font-size:15px; font-weight:600; color:#24292f;">Monthly (Long) #9 · Diciembre 2026 · Devs Edition</p>
+            </td>
+          </tr>
+          <!-- Body -->
+          <tr>
+            <td class="content" style="padding:24px 32px 32px 32px; color:#1f2328; font-size:14px; line-height:1.6;">
+              <h3 id="dart-el-hilo-de-esta-edición" style="margin: 24px 0 8px 0; font-size: 16px; font-weight: 600; color: #24292f; border-bottom: 1px solid #d0d7de; padding-bottom: 8px;">🎯 El hilo de esta edición</h3>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">Diciembre consolida el paso del asistente al agente autónomo. Los entornos en la nube ganan visibilidad y control: el agente ejecuta, prueba y muestra su trabajo, y el desarrollador puede inspeccionarlo como si fuera local.</p>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">En paralelo, la eficiencia se vuelve prioridad: nuevas técnicas reducen las idas y vueltas con el modelo, la revisión de código ajusta su esfuerzo según el riesgo y la llegada de varios modelos nuevos amplía las opciones. Para los desarrolladores, esto significa delegar tareas más largas con mayor confianza y menor coste en tokens.</p>
+              <h3 id="warning-atención" style="margin: 24px 0 8px 0; font-size: 16px; font-weight: 600; color: #24292f; border-bottom: 1px solid #d0d7de; padding-bottom: 8px;">⚠️ Atención</h3>
+              <ul style="margin: 8px 0; padding-left: 24px;">
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/" style="color: #0969da; text-decoration: underline;">GitHub Copilot models deprecated on December 14, 2026</a> — <strong style="font-weight: 600; color: #24292f;">Acción requerida</strong> — Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6 y, desde el <a href="https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/" style="color: #0969da; text-decoration: underline;">18 de diciembre</a>, Kimi K3 y MAI-Code-1.1-Flash fueron retirados. Actualiza tus flujos con las alternativas de la lista de <a href="https://docs.github.com/en/enterprise-cloud@latest/copilot/reference/ai-models/supported-models" style="color: #0969da; text-decoration: underline;">modelos compatibles</a>.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/" style="color: #0969da; text-decoration: underline;">Targeted organization model rules are closing down</a> — <strong style="font-weight: 600; color: #24292f;">Deadline: 12 de enero de 2027</strong> — Los administradores deben migrar las reglas a la configuración de modelos de cada organización siguiendo la <a href="https://docs.github.com/en/enterprise-cloud@latest/copilot/how-tos/administer-copilot/manage-for-enterprise/manage-availability-of-default-models" style="color: #0969da; text-decoration: underline;">guía de disponibilidad de modelos</a>.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/" style="color: #0969da; text-decoration: underline;">Copilot code review: Max, Adaptive, security scans generally available</a> — <strong style="font-weight: 600; color: #24292f;">Deadline: 14 de enero de 2027</strong> — El esfuerzo de revisión predeterminado pasa de Balanced a Adaptive, que puede elegir Max y consumir más créditos. Si prefieres Balanced, fíjalo en la <a href="https://docs.github.com/en/enterprise-cloud@latest/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review" style="color: #0969da; text-decoration: underline;">configuración de code review</a>.</li>
+              </ul>
+              <h3 id="rocket-pasa-a-la-acción" style="margin: 24px 0 8px 0; font-size: 16px; font-weight: 600; color: #24292f; border-bottom: 1px solid #d0d7de; padding-bottom: 8px;">🚀 Pasa a la acción</h3>
+              <ul style="margin: 8px 0; padding-left: 24px;">
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;">Prueba Claude Sonnet 5.6, GPT-6.3 Astra o Gemini Helium desde el selector de modelos; consulta la <a href="https://docs.github.com/en/enterprise-cloud@latest/copilot/reference/ai-models/supported-models" style="color: #0969da; text-decoration: underline;">lista de modelos compatibles</a>.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;">Pide a Copilot que ejecute y pruebe tu aplicación en la nube con <a href="https://docs.github.com/en/enterprise-cloud@latest/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/computer-use" style="color: #0969da; text-decoration: underline;">computer use</a>.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;">Activa el <a href="https://docs.github.com/en/enterprise-cloud@latest/copilot/concepts/prompting-and-context/programmatic-tool-calling" style="color: #0969da; text-decoration: underline;">programmatic tool calling</a> en Copilot CLI, VS Code o el Copilot app para acelerar tareas de varios pasos.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;">Lleva tus skills, agentes e instrucciones personales a la nube <a href="https://docs.github.com/en/enterprise-cloud@latest/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/personalize-cloud-sessions" style="color: #0969da; text-decoration: underline;">sincronizando tu repositorio de dotfiles</a>.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;">¿Preguntas o necesitas ayuda? Contacta con tu equipo de GitHub, estamos aquí para ayudarte.</li>
+              </ul>
+              <h3 id="trophy-top-8-de-actualizaciones-del-mes" style="margin: 24px 0 8px 0; font-size: 16px; font-weight: 600; color: #24292f; border-bottom: 1px solid #d0d7de; padding-bottom: 8px;">🏆 Top 8 de actualizaciones del mes</h3>
+              <h4 id="1-nueva-oleada-de-modelos-claude-56-gpt-63-astra-gemini-helium-y-kimi-k31-pro" style="margin: 20px 0 6px 0; font-size: 14px; font-weight: 600; color: #24292f;">1. Nueva oleada de modelos: Claude 5.6, GPT-6.3 Astra, Gemini Helium y Kimi K3.1 Pro</h4>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">Claude Opus 5.6 y Sonnet 5.6 resuelven más tareas multipaso con menos pasos; GPT-6.3 Astra iguala a su predecesor usando menos tokens. Gemini Helium y el modelo abierto Kimi K3.1 Pro completan la oferta para codificación agéntica en todos los IDE.</p>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">Sources:<br>→ <a href="https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/" style="color: #0969da; text-decoration: underline;">Changelog: Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot</a><br>→ <a href="https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/" style="color: #0969da; text-decoration: underline;">Changelog: GPT-6.3 Astra in GitHub Copilot</a><br>→ <a href="https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot/" style="color: #0969da; text-decoration: underline;">Changelog: Gemini Helium in GitHub Copilot</a><br>→ <a href="https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/" style="color: #0969da; text-decoration: underline;">Changelog: Kimi K3.1 Pro is now available in GitHub Copilot</a></p>
+              <h4 id="2-el-sandbox-en-la-nube-tan-accesible-como-tu-máquina" style="margin: 20px 0 6px 0; font-size: 14px; font-weight: 600; color: #24292f;">2. El sandbox en la nube, tan accesible como tu máquina</h4>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">Copilot ya puede usar aplicaciones de escritorio y el navegador en su sandbox, compartiendo capturas y vídeos. Además, explorador de archivos, terminal, port forwarding y conexión Tailscale son GA: inspeccionas y pruebas el trabajo del agente sin reproducir el entorno localmente.</p>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">Sources:<br>→ <a href="https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/" style="color: #0969da; text-decoration: underline;">Changelog: GitHub Copilot now supports computer use in cloud sessions</a><br>→ <a href="https://github.blog/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/" style="color: #0969da; text-decoration: underline;">Changelog: New ways to build and test with Copilot in the cloud</a></p>
+              <h4 id="3-programmatic-tool-calling-y-decision-models-agentes-más-rápidos-y-baratos" style="margin: 20px 0 6px 0; font-size: 14px; font-weight: 600; color: #24292f;">3. Programmatic tool calling y decision models: agentes más rápidos y baratos</h4>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">En preview pública, el modelo puede escribir un pequeño programa JavaScript que encadena llamadas a herramientas y devuelve solo el resultado final. Los decision models responden preguntas estructuradas con probabilidades desde el SDK o <code>copilot -p --decision</code>.</p>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">Sources:<br>→ <a href="https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/" style="color: #0969da; text-decoration: underline;">Changelog: Programmatic tool calling in GitHub Copilot</a><br>→ <a href="https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/" style="color: #0969da; text-decoration: underline;">Changelog: Decision models in GitHub Copilot</a></p>
+              <h4 id="4-copilot-code-review-esfuerzo-adaptive-max-y-análisis-de-seguridad-en-ga" style="margin: 20px 0 6px 0; font-size: 14px; font-weight: 600; color: #24292f;">4. Copilot code review: esfuerzo Adaptive, Max y análisis de seguridad en GA</h4>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">Adaptive elige entre Lite, Balanced y Max según el riesgo del PR. Secret Protection AI Scan, vulnerabilidades de dependencias y cumplimiento de licencias son GA, y un nuevo filtro de severidad permite mostrar solo los comentarios relevantes.</p>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">Sources:<br>→ <a href="https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/" style="color: #0969da; text-decoration: underline;">Changelog: Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount</a><br>→ <a href="https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/" style="color: #0969da; text-decoration: underline;">Changelog: Copilot code review: Dependency vulnerability and license compliance scans</a><br>→ <a href="https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/" style="color: #0969da; text-decoration: underline;">Changelog: Severity filters for GitHub Copilot code review</a></p>
+              <h4 id="5-agent-merge-y-automations-menos-fricción-hasta-el-merge" style="margin: 20px 0 6px 0; font-size: 14px; font-weight: 600; color: #24292f;">5. Agent Merge y Automations: menos fricción hasta el merge</h4>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">Agent Merge en la nube ahora atiende revisiones de Copilot y humanas, además de alertas de code scanning, y puede activarse por política. Las Automations se copian entre repositorios, se comparten por enlace y adjuntan resultados a issues y PR.</p>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">Sources:<br>→ <a href="https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/" style="color: #0969da; text-decoration: underline;">Changelog: Agent Merge in the cloud adds review fixes and easier rollout</a><br>→ <a href="https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/" style="color: #0969da; text-decoration: underline;">Changelog: Copilot Automations: easier sharing and new tools</a></p>
+              <h4 id="6-personaliza-copilot-y-conéctalo-a-tus-herramientas" style="margin: 20px 0 6px 0; font-size: 14px; font-weight: 600; color: #24292f;">6. Personaliza Copilot y conéctalo a tus herramientas</h4>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">Tus skills, agentes e instrucciones personales viajan a las sesiones en la nube vía dotfiles. Se suman 17 conectores (Azure DevOps, Trello, Cypress, Semgrep...) y las MCP Apps interactivas llegan al Copilot app en preview pública.</p>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">Sources:<br>→ <a href="https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/" style="color: #0969da; text-decoration: underline;">Changelog: Customize GitHub Copilot in the cloud with dotfiles</a><br>→ <a href="https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/" style="color: #0969da; text-decoration: underline;">Changelog: Connect Azure DevOps, Trello, Cypress, and more to Copilot</a><br>→ <a href="https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/" style="color: #0969da; text-decoration: underline;">Changelog: MCP Apps in the GitHub Copilot app</a></p>
+              <h4 id="7-novedades-en-los-ide-vs-code-visual-studio-jetbrains-y-xcode" style="margin: 20px 0 6px 0; font-size: 14px; font-weight: 600; color: #24292f;">7. Novedades en los IDE: VS Code, Visual Studio, JetBrains y Xcode</h4>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">VS Code añade Browser Use, modo Inbox y ventanas de chat; Visual Studio gestiona skills y servidores MCP y resuelve conflictos Git con IA. JetBrains programa automatizaciones con cron, y Copilot es GA en el asistente nativo de Xcode 27.3.</p>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">Sources:<br>→ <a href="https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/" style="color: #0969da; text-decoration: underline;">Changelog: GitHub Copilot in VS Code, November 2026 releases</a><br>→ <a href="https://github.blog/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/" style="color: #0969da; text-decoration: underline;">Changelog: GitHub Copilot in Visual Studio — November update</a><br>→ <a href="https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/" style="color: #0969da; text-decoration: underline;">Changelog: Automations cron trigger and more in Copilot for JetBrains</a><br>→ <a href="https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/" style="color: #0969da; text-decoration: underline;">Changelog: GitHub Copilot is now generally available in Xcode</a></p>
+              <h4 id="8-generación-de-imágenes-en-ga" style="margin: 20px 0 6px 0; font-size: 14px; font-weight: 600; color: #24292f;">8. Generación de imágenes en GA</h4>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">Describe en el chat la maqueta o ilustración que necesitas y Copilot la genera con GPT Image 2.5 Flare, la previsualiza y la guarda en tu proyecto. Disponible en VS Code, el Copilot app, Copilot CLI y github.com.</p>
+              <p style="margin: 8px 0; font-size: 14px; line-height: 1.6; color: #1f2328;">→ <a href="https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga/" style="color: #0969da; text-decoration: underline;">Changelog: Image generation in GitHub Copilot is generally available</a></p>
+              <h3 id="bar_chart-el-mes-en-cifras" style="margin: 24px 0 8px 0; font-size: 16px; font-weight: 600; color: #24292f; border-bottom: 1px solid #d0d7de; padding-bottom: 8px;">📊 El mes en cifras</h3>
+              <ul style="margin: 8px 0; padding-left: 24px;">
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/" style="color: #0969da; text-decoration: underline;"><strong style="font-weight: 600; color: #24292f;">41 %</strong> menos energía</a> por intento de Copilot Fusion Max frente al segundo clasificado en Terminal-Bench 4.1</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/" style="color: #0969da; text-decoration: underline;"><strong style="font-weight: 600; color: #24292f;">58 %</strong> menos coste</a> por intento con Copilot Fusion Max en el mismo análisis</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/" style="color: #0969da; text-decoration: underline;"><strong style="font-weight: 600; color: #24292f;">71,2 %</strong> de tareas resueltas</a> por Copilot Fusion Max en Terminal-Bench 4.1</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/" style="color: #0969da; text-decoration: underline;"><strong style="font-weight: 600; color: #24292f;">17</strong> nuevos conectores</a> se suman a los más de 30 servicios ya disponibles</li>
+              </ul>
+              <h3 id="pushpin-también-este-mes" style="margin: 24px 0 8px 0; font-size: 16px; font-weight: 600; color: #24292f; border-bottom: 1px solid #d0d7de; padding-bottom: 8px;">📌 También este mes</h3>
+              <ul style="margin: 8px 0; padding-left: 24px;">
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/" style="color: #0969da; text-decoration: underline;">GitHub Desktop 4.0: Copilot-assisted and per-account commits</a> — Copilot divide tus cambios en commits enfocados con mensajes generados.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/" style="color: #0969da; text-decoration: underline;">On-demand secret scanning expands to VS Code Chat</a> — <code>/security-review</code> detecta credenciales en sesiones de VS Code Chat; por defecto desde el 29 de enero de 2027.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/" style="color: #0969da; text-decoration: underline;">Work with Word, Excel and PowerPoint files in the GitHub Copilot app</a> — Crea y edita archivos de Office en un canvas junto a la conversación.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/" style="color: #0969da; text-decoration: underline;">GPT-Ada is now in private preview for GitHub Copilot</a> — Modelo de OpenAI para trabajo de codificación complejo y de larga duración.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/changelog/2026-12-15-github-noodles-in-technical-preview/" style="color: #0969da; text-decoration: underline;">GitHub Noodles is in technical preview</a> — Espacio de trabajo compartido para humanos y agentes, por invitación.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/" style="color: #0969da; text-decoration: underline;">How to use evals to make GitHub Copilot more effective</a> — Guía paso a paso para evaluar y mejorar tus skills con GitHub Copilot Evals.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;"><a href="https://github.blog/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/" style="color: #0969da; text-decoration: underline;">How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</a> — Resumen y respuestas a las preguntas más frecuentes del evento.</li>
+              <li style="margin: 4px 0; font-size: 14px; line-height: 1.5; color: #1f2328;">¿Quieres ver más? Consulta el <a href="https://github.blog/changelog/?label=copilot&amp;opened-months=3" style="color: #0969da; text-decoration: underline;">changelog completo de GitHub Copilot</a>.</li>
+              </ul>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
